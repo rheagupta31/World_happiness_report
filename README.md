@@ -38,7 +38,6 @@ world-happiness-report/
 ├── World_Happiness_Report.ipynb   # Main notebook
 ├── train.csv                      # Training data (download from Kaggle)
 ├── test.csv                       # Test data (download from Kaggle)
-├── Y_extra_trees_reg_predict.csv  # Sample predictions output
 └── README.md
 ```
 
